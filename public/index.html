@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kyron Medical Concierge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="shell">
+      <section class="hero glass">
+        <div class="brand-row">
+          <div class="brand-mark">K</div>
+          <div>
+            <p class="eyebrow">Kyron Medical</p>
+            <h1>Patient Concierge</h1>
+          </div>
+        </div>
+
+        <p class="hero-copy">
+          A human-like AI front door for physician groups that can schedule visits,
+          answer operational questions, track refill requests, and smoothly move from
+          chat to voice without losing context.
+        </p>
+
+        <div class="hero-metrics">
+          <article class="metric-card">
+            <span>Core MVP</span>
+            <strong>Chat scheduling</strong>
+            <p>Intake, provider matching, live slot suggestions, booking, email, and text opt-in.</p>
+          </article>
+          <article class="metric-card">
+            <span>Voice Handoff</span>
+            <strong>Context retained</strong>
+            <p>One tap starts a call and passes the active patient session to the voice layer.</p>
+          </article>
+        </div>
+
+        <div class="feature-strip">
+          <div class="mini-pill">Safety-first responses</div>
+          <div class="mini-pill">Provider semantic routing</div>
+          <div class="mini-pill">Callback memory by phone</div>
+          <a class="mini-pill admin-entry" href="/admin.html">Admin Dashboard</a>
+        </div>
+
+        <section class="glass side-panel">
+          <div class="panel-header">
+            <h2>Live Session</h2>
+            <span id="sessionStatus" class="status-pill">Initializing</span>
+          </div>
+          <div id="patientSnapshot" class="snapshot-list"></div>
+        </section>
+      </section>
+
+      <section class="chat-shell glass">
+        <div class="chat-header">
+          <div>
+            <p class="eyebrow">Patient-facing AI</p>
+            <h2>Care Navigation</h2>
+          </div>
+          <button id="voiceButton" class="voice-button">Continue By Phone</button>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <div class="composer-wrap">
+          <div id="quickActions" class="quick-actions"></div>
+          <form id="composer" class="composer">
+            <textarea
+              id="chatInput"
+              rows="1"
+              placeholder="Tell me what you need help with..."
+            ></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+
+      <aside class="info-rail">
+        <section class="glass rail-card">
+          <div class="panel-header">
+            <h2>Provider Match</h2>
+            <span class="status-pill subtle">30-45 day horizon</span>
+          </div>
+          <div id="providerCard" class="provider-card empty">
+            Share the body part or reason for your visit and I’ll route you to the right specialist.
+          </div>
+        </section>
+
+        <section class="glass rail-card">
+          <div class="panel-header">
+            <h2>Office Hours</h2>
+            <span class="status-pill subtle">Operational FAQs</span>
+          </div>
+          <div id="officeList" class="office-list"></div>
+        </section>
+
+        <section class="glass rail-card">
+          <div class="panel-header">
+            <h2>Voice Safety</h2>
+            <span class="status-pill subtle">Guardrails</span>
+          </div>
+          <ul class="safety-list">
+            <li>No diagnosis or treatment advice</li>
+            <li>Escalates emergencies to 911 or urgent care staff</li>
+            <li>Keeps to scheduling, logistics, and intake</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <template id="messageTemplate">
+      <article class="message">
+        <div class="message-bubble"></div>
+        <div class="message-actions"></div>
+      </article>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

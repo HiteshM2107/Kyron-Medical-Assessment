@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kyron Medical Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/admin.css" />
+  </head>
+  <body>
+    <div class="background">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="admin-shell">
+      <section class="glass admin-header">
+        <div>
+          <p class="eyebrow">Kyron Medical</p>
+          <h1>Admin Availability Dashboard</h1>
+          <p class="admin-copy">
+            Update provider availability in real time. These changes should immediately affect the
+            patient concierge mid-conversation.
+          </p>
+        </div>
+        <div class="admin-header-actions">
+          <a class="voice-button admin-link" href="/">Open patient app</a>
+          <button id="refreshButton" class="voice-button" type="button">Refresh</button>
+        </div>
+      </section>
+
+      <section class="admin-grid">
+        <aside class="glass admin-panel">
+          <div class="panel-header">
+            <h2>Provider</h2>
+            <span id="dbStatus" class="status-pill">Checking DB</span>
+          </div>
+          <div id="providerTabs" class="admin-provider-tabs"></div>
+        </aside>
+
+        <section class="glass admin-panel">
+          <div class="panel-header">
+            <h2>Manage Slots</h2>
+            <span id="activeProvider" class="status-pill subtle">No provider selected</span>
+          </div>
+
+          <form id="addSlotForm" class="admin-form">
+            <label>
+              Date
+              <input id="slotDate" type="date" required />
+            </label>
+            <label>
+              Time
+              <input id="slotTime" type="time" required />
+            </label>
+            <button type="submit">Add Slot</button>
+          </form>
+
+          <div id="slotList" class="admin-slot-list"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/admin.js" defer></script>
+  </body>
+</html>

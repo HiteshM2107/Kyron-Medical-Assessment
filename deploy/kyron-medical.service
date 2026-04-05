@@ -1,0 +1,15 @@
+[Unit]
+Description=Kyron Medical Concierge
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/var/www/kyron-medical-oa
+EnvironmentFile=/etc/kyron-medical/kyron-medical.env
+ExecStart=/usr/bin/node /var/www/kyron-medical-oa/server.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

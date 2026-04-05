@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kyron Medical Voice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/voice.css" />
+  </head>
+  <body>
+    <div class="background">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid"></div>
+    </div>
+
+    <main class="voice-shell">
+      <section class="glass voice-card">
+        <p class="eyebrow">OpenAI Realtime</p>
+        <h1>Kyron Medical Voice Concierge</h1>
+        <p class="voice-copy">
+          This voice session uses the same patient context as your chat. It is configured for
+          administrative help only and should not provide medical advice.
+        </p>
+
+        <div class="voice-controls">
+          <button id="startVoiceButton" class="voice-button" type="button">Start Voice Session</button>
+          <button id="endVoiceButton" class="voice-button secondary" type="button" disabled>End Session</button>
+          <a class="voice-button secondary voice-link" href="/">Back to chat</a>
+        </div>
+
+        <div class="voice-status-wrap">
+          <span id="voiceStatus" class="status-pill">Idle</span>
+          <span id="voiceModel" class="status-pill subtle">Model pending</span>
+        </div>
+
+        <div class="voice-panels">
+          <section class="glass voice-panel">
+            <h2>Session Events</h2>
+            <div id="eventLog" class="voice-log"></div>
+          </section>
+          <section class="glass voice-panel">
+            <h2>Safety Notes</h2>
+            <ul class="safety-list">
+              <li>Administrative workflows only</li>
+              <li>No diagnosis or treatment advice</li>
+              <li>Escalates emergencies to 911 or immediate human staff</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="/voice.js" defer></script>
+  </body>
+</html>

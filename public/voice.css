@@ -1,0 +1,72 @@
+.voice-shell {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  padding: 1.25rem;
+  display: grid;
+  place-items: center;
+}
+
+.voice-card {
+  width: min(56rem, 100%);
+  border-radius: 30px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.voice-copy {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 42rem;
+}
+
+.voice-controls,
+.voice-status-wrap {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.voice-button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.voice-link {
+  text-decoration: none;
+}
+
+.voice-panels {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 1rem;
+}
+
+.voice-panel {
+  border-radius: 24px;
+  padding: 1rem;
+}
+
+.voice-log {
+  max-height: 22rem;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.voice-log-item {
+  padding: 0.8rem 0.9rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .voice-panels {
+    grid-template-columns: 1fr;
+  }
+}
