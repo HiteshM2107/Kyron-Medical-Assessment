@@ -15,6 +15,34 @@ The app is designed as a fast-shipping MVP with a production-minded architecture
 
 ---
 
+## Screenshots
+
+### Patient Chat Experience
+
+![Patient chat home](docs/screenshots/patient-chat-home.png)
+
+### Scheduling Flow
+
+![Scheduling flow](docs/screenshots/patient-scheduling-flow-1.png)
+
+(docs/screenshots/patient-scheduling-flow-2.png)
+
+(docs/screenshots/patient-scheduling-flow-3.png)
+
+### Admin Dashboard
+
+![Admin dashboard](docs/screenshots/admin-dashboard.png)
+
+### Browser Voice Session
+
+![Voice session](docs/screenshots/voice-session.png)
+
+### Booking Confirmation
+
+![Booking confirmation](docs/screenshots/patient-scheduling-flow-3.png)
+
+---
+
 ## Features
 
 - **Conversational intake** — collects patient first name, last name, DOB, phone number, email, and appointment reason through natural chat
@@ -58,6 +86,8 @@ kyron-medical-oa/
 ├── .gitignore
 ├── README.md
 ├── DEPLOYMENT.md                    # EC2 + RDS + HTTPS deployment guide
+├── docs/
+│   └── screenshots/                 # README screenshots
 │
 ├── data/
 │   ├── providers.js                 # Hardcoded provider + office definitions
