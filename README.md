@@ -23,11 +23,11 @@ The app is designed as a fast-shipping MVP with a production-minded architecture
 
 ### Scheduling Flow
 
-![Scheduling flow](docs/screenshots/patient-scheduling-flow-1.png)
+![Collecting Details](docs/screenshots/patient-scheduling-flow-1.png)
 
-(docs/screenshots/patient-scheduling-flow-2.png)
+![Collecting Details](docs/screenshots/patient-scheduling-flow-2.png)
 
-(docs/screenshots/patient-scheduling-flow-3.png)
+![Collecting Details](docs/screenshots/patient-scheduling-flow-3.png)
 
 ### Admin Dashboard
 
